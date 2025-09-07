@@ -50,3 +50,5 @@ kubectl exec my-app -c busybox -- uname -a
 kubectl delete pod nginx-web
 kubectl delete pod my-app
 
+kubectl get nodes -w
+kubectl get services
